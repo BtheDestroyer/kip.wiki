@@ -9,3 +9,4 @@ Here's how to use Kip in your project:
 5. In your program's initialization, map some memory for Kip to use with either `MemoryMap(...)` function from `kipMemory.h` (make sure you include `kipMemory.h` or `kip.h`).
 6. In your program's shutdown, unmap any memory you've mapped with `UnmapMemory(...)`.
 7. Interpret any text as a Kip instruction with `InterpretLine(...)`.
+8. Make sure you include `kip.dll` with your project when you share it!
