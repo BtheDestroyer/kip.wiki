@@ -47,12 +47,16 @@ _Introduced in V0.2_
 
 Jumps to the address A.
 
+_NOTE_: This instruction will only work when used within a set of instructions.
+
 # JEQ
 _Introduced in V0.2_
 
     JEQ A B C
 
 Jumps to the address A if the value of B equals the value of C.
+
+_NOTE_: This instruction will only work when used within a set of instructions.
 
 # JNE
 _Introduced in V0.2_
@@ -61,12 +65,16 @@ _Introduced in V0.2_
 
 Jumps to the address A if the value of B does not equal the value of C.
 
+_NOTE_: This instruction will only work when used within a set of instructions.
+
 # JGT
 _Introduced in V0.2_
 
     JGT A B C
 
 Jumps to the address A if the value of B is greater than the value of C.
+
+_NOTE_: This instruction will only work when used within a set of instructions.
 
 # JLT
 _Introduced in V0.2_
@@ -75,6 +83,8 @@ _Introduced in V0.2_
 
 Jumps to the address A if the value of B is less than the value of C.
 
+_NOTE_: This instruction will only work when used within a set of instructions.
+
 # JGE
 _Introduced in V0.2_
 
@@ -82,12 +92,16 @@ _Introduced in V0.2_
 
 Jumps to the address A if the value of B is greater than or equal to the value of C.
 
+_NOTE_: This instruction will only work when used within a set of instructions.
+
 # JLE
 _Introduced in V0.2_
 
     JLE A B C
 
 Jumps to the address A if the value of B is less than or equal to  the value of C.
+
+_NOTE_: This instruction will only work when used within a set of instructions.
 
 # MUL
 _Introduced in V0.2_
