@@ -185,6 +185,16 @@ _Introduced in V0.2_
 
     HLT
 
-Halts execution. This will exit the current script.
+# INC
+_Introduced in V0.3_
 
-_NOTE_: This instruction will only work when used within a set of instructions.
+    INC A
+
+Increments value at address A.
+
+# DEC
+_Introduced in V0.3_
+
+    DEC A
+
+Decrements value at address A.
