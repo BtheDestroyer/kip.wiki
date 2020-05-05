@@ -88,3 +88,17 @@ _Introduced in V0.2_
     JLE A B C
 
 Jumps to the address A if the value of B is less than or equal to  the value of C.
+
+# MUL
+_Introduced in V0.2_
+
+    MUL A B C
+
+Multiplies the value of A and the value of B and stores the result at the address C.
+
+# DIV
+_Introduced in V0.2_
+
+    DIV A B C
+
+Divides the value of A by the value of B and stores the result at the address C.
