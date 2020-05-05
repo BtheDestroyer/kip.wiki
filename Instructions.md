@@ -179,3 +179,12 @@ _Introduced in V0.2_
     NOT A B 
 
 Stores the one's complement of the value of A right and stores the result at the address B.
+
+# HLT
+_Introduced in V0.2_
+
+    HLT
+
+Halts execution. This will exit the current script.
+
+_NOTE_: This instruction will only work when used within a set of instructions.
