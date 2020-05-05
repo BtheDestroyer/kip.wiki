@@ -54,20 +54,6 @@ _Introduced in V0.2_
 
 Jumps to the address A if the value of B equals the value of C.
 
-# JMP
-_Introduced in V0.2_
-
-    JMP A
-
-Jumps to the address A.
-
-# JEQ
-_Introduced in V0.2_
-
-    JEQ A B C
-
-Jumps to the address A if the value of B equals the value of C.
-
 # JNE
 _Introduced in V0.2_
 
