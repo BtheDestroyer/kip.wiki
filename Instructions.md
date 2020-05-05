@@ -102,3 +102,66 @@ _Introduced in V0.2_
     DIV A B C
 
 Divides the value of A by the value of B and stores the result at the address C.
+
+# MOD
+_Introduced in V0.2_
+
+    MOD A B C
+
+Divides the value of A by the value of B and stores the remainder at the address C.
+
+# BLS
+_Introduced in V0.2_
+
+    BLS A B C
+
+Binary left shifts the value of A by the value of B and stores the result at the address C.
+
+# BRS
+_Introduced in V0.2_
+
+    BRS A B C
+
+Binary right shifts the value of A by the value of B and stores the result at the address C.
+
+# ROL
+_Introduced in V0.2_
+
+    ROL A B C
+
+Binary rotates the value of A left by the value of B and stores the result at the address C.
+
+# ROR
+_Introduced in V0.2_
+
+    ROR A B C
+
+Binary rotates the value of A right by the value of B and stores the result at the address C.
+
+# AND
+_Introduced in V0.2_
+
+    AND A B C
+
+Binary AND the value of A right with the value of B and stores the result at the address C.
+
+# BOR
+_Introduced in V0.2_
+
+    BOR A B C
+
+Binary OR the value of A right with the value of B and stores the result at the address C.
+
+# XOR
+_Introduced in V0.2_
+
+    XOR A B C
+
+Binary XOR the value of A right with the value of B and stores the result at the address C.
+
+# NOT
+_Introduced in V0.2_
+
+    NOT A B 
+
+Stores the one's complement of the value of A right and stores the result at the address B.
