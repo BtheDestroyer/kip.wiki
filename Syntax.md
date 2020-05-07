@@ -23,3 +23,21 @@ Data is stored as 1-byte unsigned integers. Addresses are stored as 4-byte unsig
 Multiple levels of indirection are permitted but discouraged due to the rapid increase in complexity. For example, `**10` will return the value stored at the address stored at `10`. If `$0020` is stored across [10,14) and `$64` is stored at `$20`, then `**10` will return `$64`.
 
 When dereferencing different literals, place the asterisk _before_ the literal. eg: `*$20`, **not** `$*20`.
+
+# Labels
+
+__Introduced in V0.3__
+
+Labels are a good way of adding names to the locations of jump instructions. You can define a label like this:
+
+    >my_label
+
+This will store the current line number into the label. You can then retrieve that number later by simply using the label name in place of an argument, such as in a jump instruction.
+
+    >loop_start
+    ; other instructions
+    JMP loop_start
+
+You can also define labels as constants by following them with the value they should equal:
+
+    >constant 4
