@@ -1,16 +1,23 @@
-# STR
-_Introduced in V0.1_
+# STB
+_Introduced in V0.1 as STR; updated in V0.4_
 
-    STR A B
+    STB A B
 
-Stores value of A at address B.
+Stores the value of A at address B.
+
+# STB
+_Introduced in V0.4_
+
+    STA A B
+
+Stores the address of A at address B.
 
 # RDB
 _Introduced in V0.1_
 
     RDB A
 
-Prints the byte at address A. Purely for debugging.
+Prints the value at address A. Purely for debugging.
 
 # RDA
 _Introduced in V0.1_
@@ -24,7 +31,7 @@ _Introduced in V0.1_
 
     FIL A B C
 
-Fills value of A to addresses [B, B+C).
+Fills the value of A to addresses [B, B+C).
 
 # ADD
 _Introduced in V0.1_
@@ -198,3 +205,31 @@ _Introduced in V0.3_
     DEC A
 
 Decrements value at address A.
+
+# PUB
+_Introduced in V0.4_
+
+    PUB A
+
+Pushes the value of A onto the stack.
+
+# PUA
+_Introduced in V0.4_
+
+    PUA A
+
+Pushes the address of A onto the stack.
+
+# POB
+_Introduced in V0.4_
+
+    POB A
+
+Pops a value off the stack and stores it in address A.
+
+# POA
+_Introduced in V0.4_
+
+    POA A
+
+Pops an address off the stack and stores it in address A.
