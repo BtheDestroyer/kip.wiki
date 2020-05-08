@@ -26,7 +26,7 @@ When dereferencing different literals, place the asterisk _before_ the literal. 
 
 # Labels
 
-__Introduced in V0.3__
+_Introduced in V0.3_
 
 Labels are a good way of adding names to the locations of jump instructions. You can define a label like this:
 
