@@ -5,7 +5,7 @@ _Introduced in V0.1 as STR; updated in V0.4_
 
 Stores the value of A at address B.
 
-# STB
+# STA
 _Introduced in V0.4_
 
     STA A B
