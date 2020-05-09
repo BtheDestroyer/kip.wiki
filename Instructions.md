@@ -233,3 +233,10 @@ _Introduced in V0.4_
     POA A
 
 Pops an address off the stack and stores it in address A.
+
+# CPY
+_Introduced in V0.5_
+
+    CPY A B C
+
+Copies values from addresses [A,A+C) to address [B,B+C).
