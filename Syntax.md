@@ -41,3 +41,11 @@ This will store the current line number into the label. You can then retrieve th
 You can also define labels as constants by following them with the value they should equal:
 
     >constant 4
+
+## Special labels
+
+### start
+
+_Introduced in V0.5_
+
+Programs with a `start` label will begin at the line it designates. Programs without a `start` label will simply begin at line 1.
