@@ -49,3 +49,13 @@ You can also define labels as constants by following them with the value they sh
 _Introduced in V0.5_
 
 Programs with a `start` label will begin at the line it designates. Programs without a `start` label will simply begin at line 1.
+
+# Importing
+
+_Introduced in V0.6_
+
+You can import other kip files at specific locations within a kip program. This works similarly to C++'s `include`.
+
+    <file_to_import.kip
+
+This is useful for organizing programs across multiple files or leveraging preexisting libraries. Be careful when importing files that contain labels, as a label's value is determined in its _last_ definition before the program is executed.
