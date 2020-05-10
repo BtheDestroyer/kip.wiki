@@ -291,3 +291,10 @@ _Introduced in V0.5_
     CPY A B C
 
 Copies values from addresses [A,A+C) to address [B,B+C).
+
+# CAL
+_Introduced in V0.7_
+
+    CAL A
+
+Equivalent to pushing the next instruction onto the stack then jumping to the instruction at line A.
