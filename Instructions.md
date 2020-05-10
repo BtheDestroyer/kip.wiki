@@ -33,19 +33,33 @@ _Introduced in V0.1_
 
 Fills the value of A to addresses [B, B+C).
 
-# ADD
-_Introduced in V0.1_
+# ADB
+_Introduced in V0.1 as ADD; updated in V0.6_
 
-    ADD A B C
+    ADB A B C
 
 Adds the value of B to the value of A and stores it at address C.
 
-# SUB
-_Introduced in V0.2_
+# ADA
+_Introduced in V0.6_
 
-    SUB A B C
+    ADA A B C
+
+Adds the address of B to the address of A and stores it at address C.
+
+# SBB
+_Introduced in V0.2 as SUB; updated in V0.6_
+
+    SBB A B C
 
 Subtracts the value of B from the value of A and stores it at address C.
+
+# SBA
+_Introduced in V0.6_
+
+    SBA A B C
+
+Subtracts the address of B from the address of A and stores it at address C.
 
 # JMP
 _Introduced in V0.2_
@@ -110,26 +124,47 @@ Jumps to the address A if the value of B is less than or equal to  the value of 
 
 _NOTE_: This instruction will only work when used within a set of instructions.
 
-# MUL
-_Introduced in V0.2_
+# MLB
+_Introduced in V0.2 as MUL; updated in V0.6_
 
-    MUL A B C
+    MLB A B C
 
 Multiplies the value of A and the value of B and stores the result at the address C.
 
-# DIV
+# MLA
 _Introduced in V0.2_
 
-    DIV A B C
+    MLA A B C
+
+Multiplies the address of A and the address of B and stores the result at the address C.
+
+# DVB
+_Introduced in V0.2 as DIV; updated in V0.6_
+
+    DVB A B C
 
 Divides the value of A by the value of B and stores the result at the address C.
 
-# MOD
-_Introduced in V0.2_
+# DVA
+_Introduced in V0.6_
 
-    MOD A B C
+    DVA A B C
+
+Divides the address of A by the address of B and stores the result at the address C.
+
+# MDB
+_Introduced in V0.2 as MOD; updated in V0.6_
+
+    MDB A B C
 
 Divides the value of A by the value of B and stores the remainder at the address C.
+
+# MDA
+_Introduced in V0.6_
+
+    MDA A B C
+
+Divides the address of A by the address of B and stores the remainder at the address C.
 
 # BLS
 _Introduced in V0.2_
@@ -192,19 +227,35 @@ _Introduced in V0.2_
 
     HLT
 
-# INC
-_Introduced in V0.3_
+Stops the program.
 
-    INC A
+# INB
+_Introduced in V0.3 as INC; updated in V0.6_
+
+    INB A
 
 Increments value at address A.
 
-# DEC
-_Introduced in V0.3_
+# INA
+_Introduced in V0.6_
 
-    DEC A
+    INA A
+
+Increments address at address A.
+
+# DCB
+_Introduced in V0.3 as DEC; updated in V0.6_
+
+    DCB A
 
 Decrements value at address A.
+
+# DCA
+_Introduced in V0.6_
+
+    DCA A
+
+Decrements address at address A.
 
 # PUB
 _Introduced in V0.4_
