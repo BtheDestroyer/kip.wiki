@@ -12,6 +12,27 @@ _Introduced in V0.4_
 
 Stores the address of A at address B.
 
+# STS
+_Introduced in V0.8_
+
+    STS A B
+
+Stores the string of A at address B.
+
+# FIL
+_Introduced in V0.1_
+
+    FIL A B C
+
+Fills the value of A to addresses [B, B+C).
+
+# CPY
+_Introduced in V0.5_
+
+    CPY A B C
+
+Copies values from addresses [A,A+C) to address [B,B+C).
+
 # RDB
 _Introduced in V0.1_
 
@@ -26,40 +47,12 @@ _Introduced in V0.1_
 
 Prints the address at address A. Purely for debugging.
 
-# FIL
+# RDS
 _Introduced in V0.1_
 
-    FIL A B C
+    RDS A
 
-Fills the value of A to addresses [B, B+C).
-
-# ADB
-_Introduced in V0.1 as ADD; updated in V0.6_
-
-    ADB A B C
-
-Adds the value of B to the value of A and stores it at address C.
-
-# ADA
-_Introduced in V0.6_
-
-    ADA A B C
-
-Adds the address of B to the address of A and stores it at address C.
-
-# SBB
-_Introduced in V0.2 as SUB; updated in V0.6_
-
-    SBB A B C
-
-Subtracts the value of B from the value of A and stores it at address C.
-
-# SBA
-_Introduced in V0.6_
-
-    SBA A B C
-
-Subtracts the address of B from the address of A and stores it at address C.
+Prints the string at address A. If A is a string, then that string will be printed instead. Purely for debugging.
 
 # JMP
 _Introduced in V0.2_
@@ -124,6 +117,34 @@ Jumps to the address A if the value of B is less than or equal to  the value of 
 
 _NOTE_: This instruction will only work when used within a set of instructions.
 
+# ADB
+_Introduced in V0.1 as ADD; updated in V0.6_
+
+    ADB A B C
+
+Adds the value of B to the value of A and stores it at address C.
+
+# ADA
+_Introduced in V0.6_
+
+    ADA A B C
+
+Adds the address of B to the address of A and stores it at address C.
+
+# SBB
+_Introduced in V0.2 as SUB; updated in V0.6_
+
+    SBB A B C
+
+Subtracts the value of B from the value of A and stores it at address C.
+
+# SBA
+_Introduced in V0.6_
+
+    SBA A B C
+
+Subtracts the address of B from the address of A and stores it at address C.
+
 # MLB
 _Introduced in V0.2 as MUL; updated in V0.6_
 
@@ -165,6 +186,34 @@ _Introduced in V0.6_
     MDA A B C
 
 Divides the address of A by the address of B and stores the remainder at the address C.
+
+# INB
+_Introduced in V0.3 as INC; updated in V0.6_
+
+    INB A
+
+Increments value at address A.
+
+# INA
+_Introduced in V0.6_
+
+    INA A
+
+Increments address at address A.
+
+# DCB
+_Introduced in V0.3 as DEC; updated in V0.6_
+
+    DCB A
+
+Decrements value at address A.
+
+# DCA
+_Introduced in V0.6_
+
+    DCA A
+
+Decrements address at address A.
 
 # BLS
 _Introduced in V0.2_
@@ -229,34 +278,6 @@ _Introduced in V0.2_
 
 Stops the program.
 
-# INB
-_Introduced in V0.3 as INC; updated in V0.6_
-
-    INB A
-
-Increments value at address A.
-
-# INA
-_Introduced in V0.6_
-
-    INA A
-
-Increments address at address A.
-
-# DCB
-_Introduced in V0.3 as DEC; updated in V0.6_
-
-    DCB A
-
-Decrements value at address A.
-
-# DCA
-_Introduced in V0.6_
-
-    DCA A
-
-Decrements address at address A.
-
 # PUB
 _Introduced in V0.4_
 
@@ -270,6 +291,13 @@ _Introduced in V0.4_
     PUA A
 
 Pushes the address of A onto the stack.
+
+# PUS
+_Introduced in V0.8_
+
+    PUS A
+
+Pushes the string of A onto the stack.
 
 # POB
 _Introduced in V0.4_
@@ -285,12 +313,12 @@ _Introduced in V0.4_
 
 Pops an address off the stack and stores it in address A.
 
-# CPY
-_Introduced in V0.5_
+# POS
+_Introduced in V0.8_
 
-    CPY A B C
+    POS A
 
-Copies values from addresses [A,A+C) to address [B,B+C).
+Pops a string off the stack and stores it in address A.
 
 # CAL
 _Introduced in V0.7_
