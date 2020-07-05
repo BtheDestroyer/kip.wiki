@@ -41,6 +41,7 @@ This will store the current line number into the label. You can then retrieve th
 You can also define labels as constants by following them with the value they should equal:
 
     >constant 4
+    >constant_string "my string"
 
 ## Special labels
 
