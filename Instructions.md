@@ -33,6 +33,22 @@ _Introduced in V0.5_
 
 Copies values from addresses [A,A+C) to address [B,B+C).
 
+# BIN
+_Introduced in V0.9_
+
+    BIN A B
+
+Loads full file with from path A (string) to address B.
+
+_Warning_: This instruction will load the whole file at once which can be potentially unsafe and allow for buffer overflows which either cause the instruction to fail at the interpreter level by exceeding mapped memory addresses or cause your program to function in unintended ways. When using this instruction it is recommended to validate that the expected range is not exceeded by utilizing a canary byte.
+
+# SAV
+_Introduced in V0.9_
+
+    SAV A B C
+
+Saves binary data from addresses in the range [B, B+C) to the file with path A (string).
+
 # RDB
 _Introduced in V0.1_
 
