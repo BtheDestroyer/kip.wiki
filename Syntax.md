@@ -22,7 +22,7 @@ Arguments can be made up of the following types:
 
 Data is stored as 1-byte unsigned integers. Addresses are stored as 4-byte unsigned integers in little-endian format. Strings are null-terminated and currently do not support escape characters.
 
-Multiple levels of indirection are permitted but discouraged due to the rapid increase in complexity. For example, `**10` will return the value stored at the address stored at `10`. If `$0020` is stored across [10,14) and `$64` is stored at `$20`, then `**10` will return `$64`.
+Multiple levels of indirection are permitted but discouraged due to the rapid increase in complexity. For example, `**10` will return the value stored at the address stored at `10`. If `$00000020` is stored across [10,14) and `$64` is stored at `$20`, then `**10` will return `$64`.
 
 When dereferencing different literals, place the asterisk _before_ the literal. eg: `*$20`, **not** `$*20`.
 
